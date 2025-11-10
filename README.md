@@ -16,12 +16,12 @@
 
 ## 🚀 About Me
 
-I'm a **Frontend Team Lead** at **Gesund.ai**, specializing in building sophisticated healthcare applications and medical imaging solutions. With a strong foundation in **TypeScript** and modern web technologies, I create scalable, high-performance applications that make a real impact.
+I'm a **Frontend Team Lead** at **John Snow Labs**, specializing in building sophisticated healthcare applications and medical imaging solutions. With a strong foundation in **TypeScript** and modern web technologies, I create scalable, high-performance applications that make a real impact.
 
 ```typescript
 const resul = {
   role: "Frontend Team Lead",
-  company: "Gesund.ai",
+  company: "John Snow Labs",
   expertise: ["Medical Imaging", "Full-Stack Development", "AI/ML Integration"],
   currentFocus: ["Healthcare Tech", "ML Developer Tools", "Cloud Architecture"],
   languages: ["TypeScript", "JavaScript", "Go"],
@@ -100,6 +100,14 @@ const resul = {
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 
+### AI-Powered Development
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-6B4FBB?style=for-the-badge&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+
+**LLM-Powered Coding:** Cursor IDE • Claude Code • GitHub Copilot • AI-Assisted Development
+
 ---
 
 ## 📊 GitHub Statistics
@@ -128,7 +136,7 @@ const resul = {
 </div>
 
 - 🌟 **48 stars** on refine-firebase project
-- 💼 Leading frontend development at **Gesund.ai**
+- 💼 Leading frontend development at **John Snow Labs**
 - 🏥 Building production-grade medical imaging solutions
 - 🚀 Contributing to open-source healthcare technology
 - 🤝 Mentoring developers in modern web technologies
