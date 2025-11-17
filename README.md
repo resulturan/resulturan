@@ -16,7 +16,7 @@
 
 ## 🚀 About Me
 
-I'm a **Frontend Team Lead** at **John Snow Labs**, specializing in building sophisticated healthcare applications and medical imaging solutions. With a strong foundation in **TypeScript** and modern web technologies, I create scalable, high-performance applications that make a real impact.
+I'm a **Frontend Team Lead** at **yDatalabs**, specializing in building sophisticated healthcare applications and medical imaging solutions. With a strong foundation in **TypeScript** and modern web technologies, I create scalable, high-performance applications that make a real impact.
 
 ```typescript
 const resul = {
